@@ -7,4 +7,12 @@ Welcome to the diego wiki!
 ![laboratorio](https://user-images.githubusercontent.com/24567596/171507292-8f57bdf3-cbe8-44e9-bde0-8bf1c1eb99bf.PNG)
 ![automatizacion](https://user-images.githubusercontent.com/24567596/171507294-7feaa1f3-7a4c-4c6a-8f52-a8cea94f205c.PNG)
 ![disponibilidad](https://user-images.githubusercontent.com/24567596/171510304-aeda8089-7ffb-401c-accc-04a9fd8f1c30.PNG)
+![rpacognitivo](https://user-images.githubusercontent.com/24567596/172900565-6705ef13-e59d-43db-8ff3-904a8fa52d94.PNG)
+![rpanormal](https://user-images.githubusercontent.com/24567596/172900571-8a028ec2-022e-4051-84f1-50e82c06ab6f.PNG)
+![FasesRPA](https://user-images.githubusercontent.com/24567596/172900573-588e078c-e22e-48ec-a470-bda05899daf9.PNG)
+![herramientasrpa](https://user-images.githubusercontent.com/24567596/172900576-82c66431-9dcc-42c4-8aed-7ddb41b1a9e4.PNG)
+![masallarpa](https://user-images.githubusercontent.com/24567596/172900577-008aeca7-c598-469f-be44-3a40e3537f98.PNG)
+![casoexitoporvenir](https://user-images.githubusercontent.com/24567596/172901637-973222e9-634d-412a-8a80-3c6edcdc24e0.PNG)
+![videosrpa](https://user-images.githubusercontent.com/24567596/172904414-cad77b09-3f69-49b0-9891-b56215a3e34b.PNG)
+
 
